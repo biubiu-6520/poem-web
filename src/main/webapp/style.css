@@ -1,0 +1,441 @@
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    color: #294c5b;
+    font-family: 'Microsoft YaHei', 'SimSun', serif;
+    background: #f0f8fa
+}
+
+body:before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: url(images/bg.jpg) center/cover;
+    opacity: .19;
+    z-index: -1
+}
+
+nav {
+    background: #ffffffeb;
+    padding: 18px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 2px 12px #9dc4d233
+}
+
+nav strong {
+    font-size: 25px;
+    display: block;
+    margin-bottom: 12px;
+    color: #226587
+}
+
+nav a, nav button {
+    display: inline-block;
+    margin: 3px;
+    padding: 7px 13px;
+    border: 1px solid #b9dbe8;
+    border-radius: 20px;
+    background: white;
+    color: #265b76
+}
+
+nav form {
+    display: inline;
+    padding: 0;
+    border: 0;
+    background: none
+}
+
+a {
+    color: #236d91;
+    text-decoration: none
+}
+
+a:hover {
+    text-decoration: underline
+}
+
+main {
+    max-width: 1120px;
+    margin: 36px auto;
+    padding: 0 22px;
+    min-height: 70vh
+}
+
+h1 {
+    text-align: center;
+    font-size: 32px;
+    letter-spacing: 3px;
+    color: #246487
+}
+
+h2 {
+    font-size: 21px;
+    color: #28637d
+}
+
+p {
+    line-height: 1.9;
+    overflow-wrap: anywhere
+}
+
+small {
+    color: #66818a
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+    margin: 22px 0
+}
+
+article, form, details {
+    background: #fffffff0;
+    border: 1px solid #cce3ea;
+    border-radius: 14px;
+    padding: 22px;
+    margin: 12px 0;
+    box-shadow: 0 6px 20px #bdd7df30
+}
+
+article {
+    transition: transform .2s
+}
+
+article:hover {
+    transform: translateY(-2px)
+}
+
+form label {
+    display: inline-flex;
+    flex-direction: column;
+    gap: 6px;
+    margin: 7px 10px 7px 0;
+    vertical-align: top
+}
+
+input, select, textarea, button {
+    font: inherit;
+    border: 1px solid #bad6e2;
+    border-radius: 8px;
+    padding: 10px;
+    color: #294c5b;
+    background: white;
+    max-width: 100%
+}
+
+textarea {
+    width: min(650px, 75vw);
+    min-height: 100px
+}
+
+button {
+    background: #347a98;
+    color: white;
+    cursor: pointer;
+    margin: 8px 0
+}
+
+button:hover {
+    background: #255f7a
+}
+
+.reading {
+    text-align: center
+}
+
+.reading p {
+    text-align: left
+}
+
+.verse {
+    white-space: pre-wrap;
+    font-size: 24px;
+    line-height: 2.2;
+    margin: 26px 0
+}
+
+.scroll {
+    overflow: auto
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background: #fffffff0;
+    margin: 12px 0
+}
+
+td, th {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #d5e7ee;
+    overflow-wrap: anywhere
+}
+
+th {
+    background: #dceef4
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #ffffffb0;
+    color: #647e88
+}
+
+.compact form {
+    display: inline;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+    background: none;
+    margin-left: 12px
+}
+
+.check {
+    flex-direction: row
+}
+
+fieldset {
+    border: 1px solid #cce3ea;
+    margin: 10px 0
+}
+
+.hero {
+    text-align: center;
+    padding: 40px 0
+}
+
+.hero h1 {
+    font-size: clamp(28px, 5vw, 46px)
+}
+
+.category-card {
+    padding: 30px 24px
+}
+
+.category-card:hover {
+    box-shadow: 0 15px 30px #87ceeb55
+}
+
+.btn-more {
+    display: inline-block;
+    padding: 8px 18px;
+    border: 1px solid #b9dbe8;
+    border-radius: 999px
+}
+
+.section-title {
+    text-align: center;
+    margin-top: 45px
+}
+
+.fade-up {
+    animation: fade .7s both
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+        transform: translateY(20px)
+    }
+    to {
+        opacity: 1;
+        transform: none
+    }
+}
+
+@media (max-width: 600px) {
+    main {
+        margin: 15px auto
+    }
+    nav {
+        position: static
+    }
+    form label {
+        display: flex
+    }
+    article {
+        padding: 16px
+    }
+    .verse {
+        font-size: 20px
+    }
+}
+
+.category-symbol {
+    display: inline-grid;
+    place-items: center;
+    background: #e4f2f7;
+    border-radius: 12px;
+    width: 54px;
+    height: 54px;
+    color: #337895;
+    font-size: 30px
+}
+
+.text-center {
+    text-align: center
+}
+
+.text-sky-700, .text-sky-600 {
+    color: #246487
+}
+
+.text-gray-500, .text-gray-600 {
+    color: #57717b
+}
+
+.text-3xl {
+    font-size: 30px
+}
+
+.text-xl {
+    font-size: 22px
+}
+
+.font-bold {
+    font-weight: bold
+}
+
+.pb-16, .pb-20 {
+    padding-bottom: 35px
+}
+
+.leading-loose {
+    line-height: 2
+}
+
+.title-font {
+    letter-spacing: 2px
+}
+
+.hero form {
+    max-width: 560px;
+    margin: 20px auto
+}
+
+.hero form input:not([type=hidden]) {
+    width: 72%
+}
+
+/* 表单容器：水平居中 */
+.auth-container {
+    width: 100%;
+    max-width: 420px;
+    margin: 35px auto 60px;
+}
+
+/* 白色表单卡片 */
+.auth-container form {
+    width: 100%;
+    padding: 32px 36px;
+    margin: 0;
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid #cce3ea;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(52, 122, 152, 0.12);
+}
+
+/* 输入框竖向排列 */
+.auth-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* 输入框上方的文字 */
+.auth-container form label {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin: 0;
+    gap: 8px;
+    font-size: 15px;
+    color: #294c5b;
+    font-weight: 500;
+}
+
+/* 输入框样式 */
+.auth-container input:not([type="hidden"]) {
+    width: 100%;
+    height: 45px;
+    padding: 10px 14px;
+    border: 1px solid #bad6e2;
+    border-radius: 8px;
+    background: #ffffff;
+    font-size: 15px;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+/* 输入框提示文字 */
+.auth-container input::placeholder {
+    color: #a0afb6;
+    font-size: 14px;
+}
+
+/* 输入框获得焦点时的效果 */
+.auth-container input:focus {
+    border-color: #347a98;
+    box-shadow: 0 0 0 3px rgba(52, 122, 152, 0.12);
+}
+
+/* 登录和注册按钮 */
+.auth-container button {
+    display: block;
+    width: 100%;
+    height: 45px;
+    margin: 25px auto 0;
+    border: none;
+    border-radius: 8px;
+    background: #347a98;
+    color: #ffffff;
+    font-size: 17px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* 鼠标悬停按钮效果 */
+.auth-container button:hover {
+    background: #255f7a;
+    box-shadow: 0 4px 12px rgba(52, 122, 152, 0.2);
+}
+
+/* 登录与注册页面切换链接 */
+.auth-switch {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 14px;
+    color: #647e88;
+}
+
+.auth-switch a {
+    color: #347a98;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.auth-switch a:hover {
+    text-decoration: underline;
+}
+
+/* 手机端适配 */
+@media (max-width: 600px) {
+    .auth-container {
+        max-width: 100%;
+        margin: 20px auto 40px;
+    }
+    .auth-container form {
+        padding: 25px 22px;
+    }
+}

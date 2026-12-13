@@ -1,0 +1,3 @@
+url=jdbc:mysql://localhost:3306/poem_platform?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai
+user=YOUR_DB_USER
+password=YOUR_DB_PASSWORD

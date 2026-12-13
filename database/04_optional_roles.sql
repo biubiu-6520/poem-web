@@ -1,0 +1,23 @@
+CREATE ROLE IF NOT EXISTS 'role_dba', 'role_editor', 'role_reader';
+GRANT ALL PRIVILEGES ON poem_db.* TO 'role_dba';
+GRANT SELECT ON poem_db.dynasty TO 'role_reader';
+GRANT SELECT ON poem_db.genre TO 'role_reader';
+GRANT SELECT ON poem_db.theme TO 'role_reader';
+GRANT SELECT ON poem_db.poet TO 'role_reader';
+GRANT SELECT ON poem_db.v_poem_detail TO 'role_reader';
+GRANT SELECT ON poem_db.v_poet_stat TO 'role_reader';
+GRANT SELECT ON poem_db.v_theme_stat TO 'role_reader';
+GRANT EXECUTE ON PROCEDURE poem_db.sp_search_poem TO 'role_reader';
+GRANT SELECT, INSERT, DELETE ON poem_db.favorite TO 'role_reader';
+GRANT INSERT ON poem_db.`comment` TO 'role_reader';
+GRANT INSERT ON poem_db.read_log TO 'role_reader';
+GRANT SELECT, INSERT, UPDATE, DELETE ON poem_db.poem TO 'role_editor';
+GRANT SELECT, INSERT, UPDATE, DELETE ON poem_db.poet TO 'role_editor';
+GRANT SELECT, INSERT, UPDATE, DELETE ON poem_db.dynasty TO 'role_editor';
+GRANT SELECT, INSERT, UPDATE, DELETE ON poem_db.genre TO 'role_editor';
+GRANT SELECT, INSERT, UPDATE, DELETE ON poem_db.theme TO 'role_editor';
+GRANT SELECT, INSERT, UPDATE, DELETE ON poem_db.anthology TO 'role_editor';
+GRANT SELECT, INSERT, UPDATE, DELETE ON poem_db.poem_theme TO 'role_editor';
+GRANT SELECT, INSERT, UPDATE, DELETE ON poem_db.anthology_poem TO 'role_editor';
+GRANT SELECT, UPDATE(status) ON poem_db.`comment` TO 'role_editor';
+-- 实际账号由管理员创建并自行设密码，再 GRANT 对应角色、SET DEFAULT ROLE。
